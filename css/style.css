@@ -1,0 +1,112 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url("../img/fondo.png");    
+}
+#contenedor {
+    background-color: #192B42;
+    width: 100%;
+    max-width: 1140px;
+    margin-left: 6rem;
+}
+header {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #000000;
+  margin-left: -6rem;
+  margin-right: -6.3rem;
+}
+
+.navegador {
+  color: #10BE9D; 
+  font-size: 2rem;
+  font-family: "Arvo", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+nav ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+}
+nav a:hover {
+  color: #10BE9D;
+  text-decoration: none;
+}
+main{
+    color: #F3F3F3;   
+    display: flex; 
+  align-items: center;
+flex-direction: row;
+padding-bottom: 2.3rem;}
+.home {
+    width: 130rem;
+    margin-right: 1rem;
+    margin-left: 1rem;
+}
+.home h1 {
+color: #10BE9D;
+  font-family: "Arvo", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+.home img{
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    width: 100%;
+}
+.arte {
+    width: 130rem;
+    margin-right: 1rem;
+    margin-left: 1rem;
+    padding-top: 3rem;
+}
+.arte h2 {
+     font-size: 1.5rem;
+      font-family: "Arvo", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+.trayecto{width: 130rem;
+    margin-right: 1rem;
+    margin-left: 1rem;
+}
+.trayecto h2 {
+    font-size: 1.5rem;
+      font-family: "Arvo", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+footer{
+    display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  color: #F3F3F3;
+  background-color: #000000;
+  margin-left: -6rem;
+  margin-right: -6.3rem;
+  padding: 20px 40px;
+}
+.foter{
+  font-family: "Arvo", serif;
+  font-weight: 700;
+  font-style: normal; 
+}
+footer address a{
+    color: #F3F3F3;
+      text-decoration: none;
+}
+footer address a:hover {
+  color: #10BE9D;
+  text-decoration: none;
+}
