@@ -87,6 +87,17 @@ color: #10BE9D;
   font-weight: 700;
   font-style: normal;
 }
+.codigo{
+    width: 150rem;
+    margin-right: 1rem;
+    margin-left: 2rem;
+}
+.concep{
+  color: #F23C50;
+  width: 50rem;
+    margin-right: 1rem;
+    margin-left: 2rem;
+}
 footer{
     display: flex;
   justify-content: space-between; 
