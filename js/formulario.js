@@ -30,3 +30,21 @@ let inputPersonas = document.querySelector(".personas-instalacion");
 let inputDias = document.querySelector(".dias-instalacion");
 let agregarInstalacion = document.querySelector(".btn-agregar-instalacion");
 
+// Validamos cada uno por separado
+  if (isNaN(cantidadNumero) || cantidadNumero <= 0) {
+    mensajeInstalacion.innerText = "Ingresá una cantidad de instalaciones válida (mayor a 0).";
+    return;
+  }
+  if (isNaN(horasNumero) || horasNumero <= 0) {
+    mensajeInstalacion.innerText = "Ingresá una cantidad de horas válida (mayor a 0).";
+    return;
+  }
+  if (isNaN(precioNumero) || precioNumero <= 0) {
+    mensajeInstalacion.innerText = "Ingresá un valor por hora válido (mayor a 0).";
+    return;
+  }
+
+// Si pasó todas las validaciones, recién ahí reemplazamos los valores iniciales
+  cantidadInstalaciones = cantidadNumero;
+  horas = horasNumero;
+  precio = precioNumero;
