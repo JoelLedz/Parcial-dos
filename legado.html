@@ -30,9 +30,56 @@
           <h2>Influencia en el arte contemporáneo</h2>
           <p>La obra de Casey Reas ha tenido un impacto significativo en el desarrollo del arte digital y generativo. Su enfoque ha contribuido a legitimar el uso del código como un medio artístico en el contexto contemporáneo.</p>
           <p>Su influencia puede observarse en numerosos artistas y proyectos que adoptan el pensamiento basado en sistemas y algoritmos. A través de su trabajo, se ha ampliado la comprensión de las posibilidades del arte en relación con la tecnología.</p>
-       </section>
-       
+       </section>  
       </main>
+     <section class="gestion">
+  <h2>Gestión de producción</h2>
+  <p class="instrucciones">
+    Primero ingresá los datos generales del estudio. Luego cargá cada instalación una por una. 
+    Cuando termines de cargar todas, vas a poder calcular los resultados.
+  </p>
+    <form class="form-generales">
+            <h3>Datos generales</h3>
+    
+            <label for="cantidad-instalaciones">Cantidad de instalaciones a producir:
+            <input type="number" class="cantidad-instalaciones"required></label>
+
+            <label for="horas-dia">Horas de trabajo por día:</label>
+            <input type="number" class="horas-dia" required>
+
+            <label for="valor-hora">Valor del honorario por hora ($):</label>
+            <input type="number" class="valor-hora" required>
+
+            <button type="submit" class="btn-confirmar-generales" >Confirmar</button>
+    </form>
+         <form class="form-instalacion">
+                <h3>Cargar instalación</h3>
+                <p class="contador-instalaciones"></p>
+                <label for="nombre-instalacion">Nombre de la instalación:
+                <input type="text" class="nombre-instalacion"required ></label>
+
+                 <label for="personas-instalacion">Cantidad de personas necesarias:
+                 <input type="number" class="personas-instalacion"required ></label>
+
+                <label for="dias-instalacion">Días estimados de producción:
+                <input type="number" class="dias-instalacion"required ></label>
+
+                 <button type="submit" class="btn-agregar-instalacion"disabled >Agregar instalación</button>
+          </form>
+ 
+           <p class="mensaje-instalacion"></p>
+
+
+          <button class="btn-calcular" disabled >Calcular resultados</button>
+
+         <div class="resultados">
+    <p class="resultado-costo-dia"></p>
+    <p class="resultado-instalacion-larga"></p>
+    <p class="resultado-porcentaje"></p>
+         </div>
+
+         <button class="btn-reiniciar"disabled >Reiniciar</button>
+     </section>
      <footer>
              <p class="foter"><strong>Casey Reas</strong><p>
               <p>Joel Ledezma - Segundo Parcial - Informática General - Artes Multimediales - UNA</p>
@@ -42,6 +89,6 @@
          </address>
      </footer>
  </div>
- <script src="js/galeria.js"></script>
+ <script src="js/formulario.js"></script>
 </body>
 </html>
